@@ -1,0 +1,59 @@
+* { 
+    box-sizing: border-box; 
+    margin: 0; 
+    padding: 0; 
+}
+
+html, body { 
+    height: 100%; 
+}
+
+body {
+    font-family: system-ui, Segoe UI, Roboto, Arial;
+    display: grid;
+    place-items: center;
+    min-height: 100vh;
+    background-color: #FAF6FF;
+
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'><g transform='translate(60 60)'><g fill='%23EF476F'><circle r='10' cx='0' cy='-28'/><circle r='10' cx='24' cy='-14'/><circle r='10' cx='24' cy='14'/><circle r='10' cx='0' cy='28'/><circle r='10' cx='-24' cy='14'/><circle r='10' cx='-24' cy='-14'/></g><circle r='10' fill='%23FFD166' /></g></svg>");
+    background-repeat: repeat;
+    background-size: 140px 140px;
+}
+
+.stage {
+    width: min(40vw, 300px);
+    height: min(50vh);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 3rem;
+}
+
+.card {
+    padding: 2rem;
+    border-radius: 10px;
+    backdrop-filter: blur(6px) saturate(110%);
+    background: rgba(255, 254, 254, 0.55);
+    box-shadow: 0 10px 30px rgba(0,0,0,0,1);
+    animation: floaty 1s infinite;
+}
+
+.center-image {
+    width: min(60vw 420px);
+    max-height: 70vh;
+    object-fit: cover;
+    border-radius: 16px;
+    border: 6px solid rgba(255,255,255,0.25);
+    box-shadow: 0 18px 40px rgba(0,0,0,0,2);
+    transition: transform 0.5s, box-shadow 0.3s ;
+}
+.center-image:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 26px 50px rgba(0,0,0,0,0.25);
+}
+
+@keyframes floaty {
+    0% {transform: translateY(0);}
+    50% {transform: translateY(-6px);}
+    100% {transform: translateY(0);}
+}
